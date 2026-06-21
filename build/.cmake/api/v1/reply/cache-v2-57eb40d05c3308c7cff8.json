@@ -1,0 +1,2963 @@
+{
+	"entries" : 
+	[
+		{
+			"name" : "CMAKE_ADDR2LINE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/addr2line"
+		},
+		{
+			"name" : "CMAKE_AR",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/ar"
+		},
+		{
+			"name" : "CMAKE_BUILD_TYPE",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "STRING",
+			"value" : "Debug"
+		},
+		{
+			"name" : "CMAKE_CACHEFILE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "This is the directory where this CMakeCache.txt was created"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/mnt/d/desktop/vdt/build"
+		},
+		{
+			"name" : "CMAKE_CACHE_MAJOR_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Major version of cmake used to create the current loaded cache"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "3"
+		},
+		{
+			"name" : "CMAKE_CACHE_MINOR_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Minor version of cmake used to create the current loaded cache"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "28"
+		},
+		{
+			"name" : "CMAKE_CACHE_PATCH_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Patch version of cmake used to create the current loaded cache"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "3"
+		},
+		{
+			"name" : "CMAKE_COLOR_MAKEFILE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Enable/Disable color output during build."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "ON"
+		},
+		{
+			"name" : "CMAKE_COMMAND",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to CMake executable."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/bin/cmake"
+		},
+		{
+			"name" : "CMAKE_CPACK_COMMAND",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to cpack program executable."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/bin/cpack"
+		},
+		{
+			"name" : "CMAKE_CTEST_COMMAND",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to ctest program executable."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/bin/ctest"
+		},
+		{
+			"name" : "CMAKE_CXX_COMPILER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/g++"
+		},
+		{
+			"name" : "CMAKE_C_COMPILER",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/gcc"
+		},
+		{
+			"name" : "CMAKE_C_COMPILER_AR",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/gcc-ar-13"
+		},
+		{
+			"name" : "CMAKE_C_COMPILER_RANLIB",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/gcc-ranlib-13"
+		},
+		{
+			"name" : "CMAKE_C_FLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the C compiler during all build types."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_C_FLAGS_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the C compiler during DEBUG builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : "-g"
+		},
+		{
+			"name" : "CMAKE_C_FLAGS_MINSIZEREL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the C compiler during MINSIZEREL builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : "-Os -DNDEBUG"
+		},
+		{
+			"name" : "CMAKE_C_FLAGS_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the C compiler during RELEASE builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : "-O3 -DNDEBUG"
+		},
+		{
+			"name" : "CMAKE_C_FLAGS_RELWITHDEBINFO",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the C compiler during RELWITHDEBINFO builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : "-O2 -g -DNDEBUG"
+		},
+		{
+			"name" : "CMAKE_DLLTOOL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "CMAKE_DLLTOOL-NOTFOUND"
+		},
+		{
+			"name" : "CMAKE_EXECUTABLE_FORMAT",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Executable file format"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "ELF"
+		},
+		{
+			"name" : "CMAKE_EXE_LINKER_FLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during all build types."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_EXE_LINKER_FLAGS_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during DEBUG builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_EXE_LINKER_FLAGS_MINSIZEREL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during MINSIZEREL builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_EXE_LINKER_FLAGS_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during RELEASE builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during RELWITHDEBINFO builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_EXPORT_COMPILE_COMMANDS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "TRUE"
+		},
+		{
+			"name" : "CMAKE_EXTRA_GENERATOR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Name of external makefile project generator."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_FIND_PACKAGE_REDIRECTS_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake."
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/mnt/d/desktop/vdt/build/CMakeFiles/pkgRedirects"
+		},
+		{
+			"name" : "CMAKE_GENERATOR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Name of generator."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "Unix Makefiles"
+		},
+		{
+			"name" : "CMAKE_GENERATOR_INSTANCE",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Generator instance identifier."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_GENERATOR_PLATFORM",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Name of generator platform."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_GENERATOR_TOOLSET",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Name of generator toolset."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_HOME_DIRECTORY",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Source directory with the top level CMakeLists.txt file for this project"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/mnt/d/desktop/vdt"
+		},
+		{
+			"name" : "CMAKE_INSTALL_PREFIX",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Install path prefix, prepended onto install directories."
+				}
+			],
+			"type" : "PATH",
+			"value" : "/usr/local"
+		},
+		{
+			"name" : "CMAKE_INSTALL_SO_NO_EXE",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Install .so files without execute permission."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "CMAKE_LINKER",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/ld"
+		},
+		{
+			"name" : "CMAKE_MAKE_PROGRAM",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/gmake"
+		},
+		{
+			"name" : "CMAKE_MODULE_LINKER_FLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of modules during all build types."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_MODULE_LINKER_FLAGS_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of modules during DEBUG builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of modules during MINSIZEREL builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_MODULE_LINKER_FLAGS_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of modules during RELEASE builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of modules during RELWITHDEBINFO builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_NM",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/nm"
+		},
+		{
+			"name" : "CMAKE_NUMBER_OF_MAKEFILES",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "number of local generators"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "CMAKE_OBJCOPY",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/objcopy"
+		},
+		{
+			"name" : "CMAKE_OBJDUMP",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/objdump"
+		},
+		{
+			"name" : "CMAKE_PLATFORM_INFO_INITIALIZED",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Platform information initialized"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "CMAKE_PROJECT_DESCRIPTION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_PROJECT_HOMEPAGE_URL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_PROJECT_NAME",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "hyperdpi"
+		},
+		{
+			"name" : "CMAKE_RANLIB",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/ranlib"
+		},
+		{
+			"name" : "CMAKE_READELF",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/readelf"
+		},
+		{
+			"name" : "CMAKE_ROOT",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to CMake installation."
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/share/cmake-3.28"
+		},
+		{
+			"name" : "CMAKE_SHARED_LINKER_FLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of shared libraries during all build types."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_SHARED_LINKER_FLAGS_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of shared libraries during DEBUG builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of shared libraries during MINSIZEREL builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_SHARED_LINKER_FLAGS_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of shared libraries during RELEASE builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of shared libraries during RELWITHDEBINFO builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_SKIP_INSTALL_RPATH",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "If set, runtime paths are not added when installing shared libraries, but are added when building."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "NO"
+		},
+		{
+			"name" : "CMAKE_SKIP_RPATH",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "If set, runtime paths are not added when using shared libraries."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "NO"
+		},
+		{
+			"name" : "CMAKE_STATIC_LINKER_FLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of static libraries during all build types."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_STATIC_LINKER_FLAGS_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of static libraries during DEBUG builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of static libraries during MINSIZEREL builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_STATIC_LINKER_FLAGS_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of static libraries during RELEASE builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Flags used by the linker during the creation of static libraries during RELWITHDEBINFO builds."
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "CMAKE_STRIP",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/strip"
+		},
+		{
+			"name" : "CMAKE_TAPI",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a program."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "CMAKE_TAPI-NOTFOUND"
+		},
+		{
+			"name" : "CMAKE_UNAME",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "uname command"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/bin/uname"
+		},
+		{
+			"name" : "CMAKE_VERBOSE_MAKEFILE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "FALSE"
+		},
+		{
+			"name" : "DPDK_CFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-I/usr/include/dpdk;-I/usr/include/dpdk/../x86_64-linux-gnu/dpdk;-include;rte_config.h;-march=corei7;-mrtm;-I/usr/include/x86_64-linux-gnu;-I/usr/include;-I/usr/include/libnl3;-I/usr/include/dbus-1.0;-I/usr/lib/x86_64-linux-gnu/dbus-1.0/include"
+		},
+		{
+			"name" : "DPDK_CFLAGS_I",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_CFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-include;rte_config.h;-march=corei7;-mrtm"
+		},
+		{
+			"name" : "DPDK_FOUND",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "DPDK_INCLUDEDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include/dpdk"
+		},
+		{
+			"name" : "DPDK_INCLUDE_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include/dpdk;/usr/include/dpdk/../x86_64-linux-gnu/dpdk;/usr/include/x86_64-linux-gnu;/usr/include;/usr/include/libnl3;/usr/include/dbus-1.0;/usr/lib/x86_64-linux-gnu/dbus-1.0/include"
+		},
+		{
+			"name" : "DPDK_LDFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-Wl,--as-needed;-L/usr/lib/x86_64-linux-gnu;-lrte_node;-lrte_graph;-lrte_pipeline;-lrte_table;-lrte_pdump;-lrte_port;-lrte_fib;-lrte_pdcp;-lrte_ipsec;-lrte_vhost;-lrte_stack;-lrte_security;-lrte_sched;-lrte_reorder;-lrte_rib;-lrte_mldev;-lrte_regexdev;-lrte_rawdev;-lrte_power;-lrte_pcapng;-lrte_member;-lrte_lpm;-lrte_latencystats;-lrte_jobstats;-lrte_ip_frag;-lrte_gso;-lrte_gro;-lrte_gpudev;-lrte_dispatcher;-lrte_eventdev;-lrte_efd;-lrte_dmadev;-lrte_distributor;-lrte_cryptodev;-lrte_compressdev;-lrte_cfgfile;-lrte_bpf;-lrte_bitratestats;-lrte_bbdev;-lrte_acl;-lrte_timer;-lrte_hash;-lrte_metrics;-lrte_cmdline;-lrte_pci;-lrte_ethdev;-lrte_meter;-lrte_net;-lrte_mbuf;-lrte_mempool;-lrte_rcu;-lrte_ring;-lrte_eal;-lrte_telemetry;-lrte_kvargs;-lrte_log;-lbsd"
+		},
+		{
+			"name" : "DPDK_LDFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-Wl,--as-needed"
+		},
+		{
+			"name" : "DPDK_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "DPDK_LIBRARIES",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "rte_node;rte_graph;rte_pipeline;rte_table;rte_pdump;rte_port;rte_fib;rte_pdcp;rte_ipsec;rte_vhost;rte_stack;rte_security;rte_sched;rte_reorder;rte_rib;rte_mldev;rte_regexdev;rte_rawdev;rte_power;rte_pcapng;rte_member;rte_lpm;rte_latencystats;rte_jobstats;rte_ip_frag;rte_gso;rte_gro;rte_gpudev;rte_dispatcher;rte_eventdev;rte_efd;rte_dmadev;rte_distributor;rte_cryptodev;rte_compressdev;rte_cfgfile;rte_bpf;rte_bitratestats;rte_bbdev;rte_acl;rte_timer;rte_hash;rte_metrics;rte_cmdline;rte_pci;rte_ethdev;rte_meter;rte_net;rte_mbuf;rte_mempool;rte_rcu;rte_ring;rte_eal;rte_telemetry;rte_kvargs;rte_log;bsd"
+		},
+		{
+			"name" : "DPDK_LIBRARY_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "DPDK_LIBS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_LIBS_L",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_LIBS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_LIBS_PATHS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_MODULE_NAME",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "libdpdk"
+		},
+		{
+			"name" : "DPDK_PREFIX",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr"
+		},
+		{
+			"name" : "DPDK_STATIC_CFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-I/usr/include/dpdk;-I/usr/include/dpdk/../x86_64-linux-gnu/dpdk;-include;rte_config.h;-march=corei7;-mrtm;-I/usr/include/x86_64-linux-gnu;-I/usr/include;-I/usr/include/libnl3;-I/usr/include/dbus-1.0;-I/usr/lib/x86_64-linux-gnu/dbus-1.0/include"
+		},
+		{
+			"name" : "DPDK_STATIC_CFLAGS_I",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_STATIC_CFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-include;rte_config.h;-march=corei7;-mrtm"
+		},
+		{
+			"name" : "DPDK_STATIC_INCLUDE_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include/dpdk;/usr/include/dpdk/../x86_64-linux-gnu/dpdk;/usr/include/x86_64-linux-gnu;/usr/include;/usr/include/libnl3;/usr/include/dbus-1.0;/usr/lib/x86_64-linux-gnu/dbus-1.0/include"
+		},
+		{
+			"name" : "DPDK_STATIC_LDFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-Wl,--whole-archive;-L/usr/lib/x86_64-linux-gnu;-l:librte_common_cpt.a;-l:librte_common_dpaax.a;-l:librte_common_iavf.a;-l:librte_common_idpf.a;-l:librte_common_octeontx.a;-l:librte_bus_auxiliary.a;-l:librte_bus_cdx.a;-l:librte_bus_dpaa.a;-l:librte_bus_fslmc.a;-l:librte_bus_ifpga.a;-l:librte_bus_pci.a;-l:librte_bus_platform.a;-l:librte_bus_vdev.a;-l:librte_bus_vmbus.a;-l:librte_common_cnxk.a;-l:librte_common_mlx5.a;-l:librte_common_nfp.a;-l:librte_common_qat.a;-l:librte_common_sfc_efx.a;-l:librte_mempool_bucket.a;-l:librte_mempool_cnxk.a;-l:librte_mempool_dpaa.a;-l:librte_mempool_dpaa2.a;-l:librte_mempool_octeontx.a;-l:librte_mempool_ring.a;-l:librte_mempool_stack.a;-l:librte_dma_cnxk.a;-l:librte_dma_dpaa.a;-l:librte_dma_dpaa2.a;-l:librte_dma_hisilicon.a;-l:librte_dma_idxd.a;-l:librte_dma_ioat.a;-l:librte_dma_skeleton.a;-l:librte_net_af_packet.a;-l:librte_net_af_xdp.a;-l:librte_net_ark.a;-l:librte_net_atlantic.a;-l:librte_net_avp.a;-l:librte_net_axgbe.a;-l:librte_net_bnx2x.a;-l:librte_net_bnxt.a;-l:librte_net_bond.a;-l:librte_net_cnxk.a;-l:librte_net_cpfl.a;-l:librte_net_cxgbe.a;-l:librte_net_dpaa.a;-l:librte_net_dpaa2.a;-l:librte_net_e1000.a;-l:librte_net_ena.a;-l:librte_net_enetc.a;-l:librte_net_enetfec.a;-l:librte_net_enic.a;-l:librte_net_failsafe.a;-l:librte_net_fm10k.a;-l:librte_net_gve.a;-l:librte_net_hinic.a;-l:librte_net_hns3.a;-l:librte_net_i40e.a;-l:librte_net_iavf.a;-l:librte_net_ice.a;-l:librte_net_idpf.a;-l:librte_net_igc.a;-l:librte_net_ionic.a;-l:librte_net_ipn3ke.a;-l:librte_net_ixgbe.a;-l:librte_net_mana.a;-l:librte_net_memif.a;-l:librte_net_mlx4.a;-l:librte_net_mlx5.a;-l:librte_net_netvsc.a;-l:librte_net_nfp.a;-l:librte_net_ngbe.a;-l:librte_net_null.a;-l:librte_net_octeontx.a;-l:librte_net_octeon_ep.a;-l:librte_net_pcap.a;-l:librte_net_pfe.a;-l:librte_net_qede.a;-l:librte_net_ring.a;-l:librte_net_sfc.a;-l:librte_net_softnic.a;-l:librte_net_tap.a;-l:librte_net_thunderx.a;-l:librte_net_txgbe.a;-l:librte_net_vdev_netvsc.a;-l:librte_net_vhost.a;-l:librte_net_virtio.a;-l:librte_net_vmxnet3.a;-l:librte_raw_cnxk_bphy.a;-l:librte_raw_cnxk_gpio.a;-l:librte_raw_dpaa2_cmdif.a;-l:librte_raw_ifpga.a;-l:librte_raw_ntb.a;-l:librte_raw_skeleton.a;-l:librte_crypto_bcmfs.a;-l:librte_crypto_caam_jr.a;-l:librte_crypto_ccp.a;-l:librte_crypto_cnxk.a;-l:librte_crypto_dpaa_sec.a;-l:librte_crypto_dpaa2_sec.a;-l:librte_crypto_ipsec_mb.a;-l:librte_crypto_mlx5.a;-l:librte_crypto_nitrox.a;-l:librte_crypto_null.a;-l:librte_crypto_octeontx.a;-l:librte_crypto_openssl.a;-l:librte_crypto_scheduler.a;-l:librte_crypto_virtio.a;-l:librte_compress_isal.a;-l:librte_compress_mlx5.a;-l:librte_compress_octeontx.a;-l:librte_compress_zlib.a;-l:librte_regex_mlx5.a;-l:librte_regex_cn9k.a;-l:librte_ml_cnxk.a;-l:librte_vdpa_ifc.a;-l:librte_vdpa_mlx5.a;-l:librte_vdpa_nfp.a;-l:librte_vdpa_sfc.a;-l:librte_event_cnxk.a;-l:librte_event_dlb2.a;-l:librte_event_dpaa.a;-l:librte_event_dpaa2.a;-l:librte_event_dsw.a;-l:librte_event_opdl.a;-l:librte_event_skeleton.a;-l:librte_event_sw.a;-l:librte_event_octeontx.a;-l:librte_baseband_acc.a;-l:librte_baseband_fpga_5gnr_fec.a;-l:librte_baseband_fpga_lte_fec.a;-l:librte_baseband_la12xx.a;-l:librte_baseband_null.a;-l:librte_baseband_turbo_sw.a;-l:librte_node.a;-l:librte_graph.a;-l:librte_pipeline.a;-l:librte_table.a;-l:librte_pdump.a;-l:librte_port.a;-l:librte_fib.a;-l:librte_pdcp.a;-l:librte_ipsec.a;-l:librte_vhost.a;-l:librte_stack.a;-l:librte_security.a;-l:librte_sched.a;-l:librte_reorder.a;-l:librte_rib.a;-l:librte_mldev.a;-l:librte_regexdev.a;-l:librte_rawdev.a;-l:librte_power.a;-l:librte_pcapng.a;-l:librte_member.a;-l:librte_lpm.a;-l:librte_latencystats.a;-l:librte_jobstats.a;-l:librte_ip_frag.a;-l:librte_gso.a;-l:librte_gro.a;-l:librte_gpudev.a;-l:librte_dispatcher.a;-l:librte_eventdev.a;-l:librte_efd.a;-l:librte_dmadev.a;-l:librte_distributor.a;-l:librte_cryptodev.a;-l:librte_compressdev.a;-l:librte_cfgfile.a;-l:librte_bpf.a;-l:librte_bitratestats.a;-l:librte_bbdev.a;-l:librte_acl.a;-l:librte_timer.a;-l:librte_hash.a;-l:librte_metrics.a;-l:librte_cmdline.a;-l:librte_pci.a;-l:librte_ethdev.a;-l:librte_meter.a;-l:librte_net.a;-l:librte_mbuf.a;-l:librte_mempool.a;-l:librte_rcu.a;-l:librte_ring.a;-l:librte_eal.a;-l:librte_telemetry.a;-l:librte_kvargs.a;-l:librte_log.a;-Wl,--no-whole-archive;-Wl,--export-dynamic;-lIPSec_MB;-lrt;-latomic;-Wl,--as-needed;-lrte_node;-lrte_graph;-lrte_pipeline;-lrte_table;-lrte_pdump;-lrte_port;-lrte_fib;-lrte_pdcp;-lrte_ipsec;-lrte_vhost;-lrte_stack;-lrte_security;-lrte_sched;-lrte_reorder;-lrte_rib;-lrte_mldev;-lrte_regexdev;-lrte_rawdev;-lrte_power;-lrte_pcapng;-lrte_member;-lrte_lpm;-lrte_latencystats;-lrte_jobstats;-lrte_ip_frag;-lrte_gso;-lrte_gro;-lrte_gpudev;-lrte_dispatcher;-lrte_eventdev;-lrte_efd;-lrte_dmadev;-lrte_distributor;-lrte_cryptodev;-lrte_compressdev;-lrte_cfgfile;-lrte_bpf;-lrte_bitratestats;-lrte_bbdev;-lrte_acl;-lrte_timer;-lrte_hash;-lrte_metrics;-lrte_cmdline;-lrte_pci;-lrte_ethdev;-lrte_meter;-lrte_net;-lrte_mbuf;-lrte_mempool;-lrte_rcu;-lrte_ring;-lrte_eal;-lrte_telemetry;-lrte_kvargs;-lrte_log;-pthread;-lm;-ldl;-lnuma;-lfdt;-lbsd;-lmd;-L/usr/lib/x86_64-linux-gnu;-lmlx5;-L/usr/lib/x86_64-linux-gnu;-libverbs;-lbnxt_re-rdmav34;-lcxgb4-rdmav34;-lefa;-lerdma-rdmav34;-lhns-rdmav34;-lirdma-rdmav34;-lmana;-lmlx4;-lmlx5;-lmthca-rdmav34;-locrdma-rdmav34;-lqedr-rdmav34;-lvmw_pvrdma-rdmav34;-lhfi1verbs-rdmav34;-lipathverbs-rdmav34;-lrxe-rdmav34;-lsiw-rdmav34;-L/usr/lib/x86_64-linux-gnu;-lpthread;-lnl-3;-lpthread;-libverbs;-lbnxt_re-rdmav34;-lcxgb4-rdmav34;-lefa;-lerdma-rdmav34;-lhns-rdmav34;-lirdma-rdmav34;-lmlx4;-lmlx5;-lmthca-rdmav34;-locrdma-rdmav34;-lqedr-rdmav34;-lvmw_pvrdma-rdmav34;-lhfi1verbs-rdmav34;-lipathverbs-rdmav34;-lrxe-rdmav34;-lsiw-rdmav34;-libverbs;-L/usr/lib/x86_64-linux-gnu;-lpthread;-lnl-3;-lpthread;-lxdp;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-lelf;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib;-pthread;-lz;-lbpf;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-pthread;-lz;-lz;-ljansson;-lmana;-L/usr/lib/x86_64-linux-gnu;-libverbs;-lbnxt_re-rdmav34;-lcxgb4-rdmav34;-lefa;-lerdma-rdmav34;-lhns-rdmav34;-lirdma-rdmav34;-lmana;-lmlx5;-lmthca-rdmav34;-locrdma-rdmav34;-lqedr-rdmav34;-lvmw_pvrdma-rdmav34;-lhfi1verbs-rdmav34;-lipathverbs-rdmav34;-lrxe-rdmav34;-lsiw-rdmav34;-libverbs;-L/usr/lib/x86_64-linux-gnu;-lpthread;-lnl-3;-lpthread;-lmlx4;-L/usr/lib/x86_64-linux-gnu;-libverbs;-lbnxt_re-rdmav34;-lcxgb4-rdmav34;-lefa;-lerdma-rdmav34;-lhns-rdmav34;-lirdma-rdmav34;-lmana;-lmlx4;-lmlx5;-lmthca-rdmav34;-locrdma-rdmav34;-lqedr-rdmav34;-lvmw_pvrdma-rdmav34;-lhfi1verbs-rdmav34;-lipathverbs-rdmav34;-lrxe-rdmav34;-lsiw-rdmav34;-L/usr/lib/x86_64-linux-gnu;-lpthread;-lnl-3;-lpthread;-lpcap;-L/usr/lib/x86_64-linux-gnu;-ldbus-1;-lsystemd;-libverbs;-lbnxt_re-rdmav34;-lcxgb4-rdmav34;-lefa;-lerdma-rdmav34;-lhns-rdmav34;-lirdma-rdmav34;-lmana;-lmlx4;-lmlx5;-lmthca-rdmav34;-locrdma-rdmav34;-lqedr-rdmav34;-lvmw_pvrdma-rdmav34;-lhfi1verbs-rdmav34;-lipathverbs-rdmav34;-lrxe-rdmav34;-lsiw-rdmav34;-libverbs;-L/usr/lib/x86_64-linux-gnu;-lpthread;-lnl-route-3;-lnl-3;-lpthread;-lcrypto;-ldl;-pthread;-lisal;-lelf;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-lz;-lzstd;-pthread"
+		},
+		{
+			"name" : "DPDK_STATIC_LDFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-Wl,--whole-archive;-Wl,--no-whole-archive;-Wl,--export-dynamic;-Wl,--as-needed;-pthread;-pthread;-pthread;-pthread;-pthread"
+		},
+		{
+			"name" : "DPDK_STATIC_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_STATIC_LIBRARIES",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ":librte_common_cpt.a;:librte_common_dpaax.a;:librte_common_iavf.a;:librte_common_idpf.a;:librte_common_octeontx.a;:librte_bus_auxiliary.a;:librte_bus_cdx.a;:librte_bus_dpaa.a;:librte_bus_fslmc.a;:librte_bus_ifpga.a;:librte_bus_pci.a;:librte_bus_platform.a;:librte_bus_vdev.a;:librte_bus_vmbus.a;:librte_common_cnxk.a;:librte_common_mlx5.a;:librte_common_nfp.a;:librte_common_qat.a;:librte_common_sfc_efx.a;:librte_mempool_bucket.a;:librte_mempool_cnxk.a;:librte_mempool_dpaa.a;:librte_mempool_dpaa2.a;:librte_mempool_octeontx.a;:librte_mempool_ring.a;:librte_mempool_stack.a;:librte_dma_cnxk.a;:librte_dma_dpaa.a;:librte_dma_dpaa2.a;:librte_dma_hisilicon.a;:librte_dma_idxd.a;:librte_dma_ioat.a;:librte_dma_skeleton.a;:librte_net_af_packet.a;:librte_net_af_xdp.a;:librte_net_ark.a;:librte_net_atlantic.a;:librte_net_avp.a;:librte_net_axgbe.a;:librte_net_bnx2x.a;:librte_net_bnxt.a;:librte_net_bond.a;:librte_net_cnxk.a;:librte_net_cpfl.a;:librte_net_cxgbe.a;:librte_net_dpaa.a;:librte_net_dpaa2.a;:librte_net_e1000.a;:librte_net_ena.a;:librte_net_enetc.a;:librte_net_enetfec.a;:librte_net_enic.a;:librte_net_failsafe.a;:librte_net_fm10k.a;:librte_net_gve.a;:librte_net_hinic.a;:librte_net_hns3.a;:librte_net_i40e.a;:librte_net_iavf.a;:librte_net_ice.a;:librte_net_idpf.a;:librte_net_igc.a;:librte_net_ionic.a;:librte_net_ipn3ke.a;:librte_net_ixgbe.a;:librte_net_mana.a;:librte_net_memif.a;:librte_net_mlx4.a;:librte_net_mlx5.a;:librte_net_netvsc.a;:librte_net_nfp.a;:librte_net_ngbe.a;:librte_net_null.a;:librte_net_octeontx.a;:librte_net_octeon_ep.a;:librte_net_pcap.a;:librte_net_pfe.a;:librte_net_qede.a;:librte_net_ring.a;:librte_net_sfc.a;:librte_net_softnic.a;:librte_net_tap.a;:librte_net_thunderx.a;:librte_net_txgbe.a;:librte_net_vdev_netvsc.a;:librte_net_vhost.a;:librte_net_virtio.a;:librte_net_vmxnet3.a;:librte_raw_cnxk_bphy.a;:librte_raw_cnxk_gpio.a;:librte_raw_dpaa2_cmdif.a;:librte_raw_ifpga.a;:librte_raw_ntb.a;:librte_raw_skeleton.a;:librte_crypto_bcmfs.a;:librte_crypto_caam_jr.a;:librte_crypto_ccp.a;:librte_crypto_cnxk.a;:librte_crypto_dpaa_sec.a;:librte_crypto_dpaa2_sec.a;:librte_crypto_ipsec_mb.a;:librte_crypto_mlx5.a;:librte_crypto_nitrox.a;:librte_crypto_null.a;:librte_crypto_octeontx.a;:librte_crypto_openssl.a;:librte_crypto_scheduler.a;:librte_crypto_virtio.a;:librte_compress_isal.a;:librte_compress_mlx5.a;:librte_compress_octeontx.a;:librte_compress_zlib.a;:librte_regex_mlx5.a;:librte_regex_cn9k.a;:librte_ml_cnxk.a;:librte_vdpa_ifc.a;:librte_vdpa_mlx5.a;:librte_vdpa_nfp.a;:librte_vdpa_sfc.a;:librte_event_cnxk.a;:librte_event_dlb2.a;:librte_event_dpaa.a;:librte_event_dpaa2.a;:librte_event_dsw.a;:librte_event_opdl.a;:librte_event_skeleton.a;:librte_event_sw.a;:librte_event_octeontx.a;:librte_baseband_acc.a;:librte_baseband_fpga_5gnr_fec.a;:librte_baseband_fpga_lte_fec.a;:librte_baseband_la12xx.a;:librte_baseband_null.a;:librte_baseband_turbo_sw.a;:librte_node.a;:librte_graph.a;:librte_pipeline.a;:librte_table.a;:librte_pdump.a;:librte_port.a;:librte_fib.a;:librte_pdcp.a;:librte_ipsec.a;:librte_vhost.a;:librte_stack.a;:librte_security.a;:librte_sched.a;:librte_reorder.a;:librte_rib.a;:librte_mldev.a;:librte_regexdev.a;:librte_rawdev.a;:librte_power.a;:librte_pcapng.a;:librte_member.a;:librte_lpm.a;:librte_latencystats.a;:librte_jobstats.a;:librte_ip_frag.a;:librte_gso.a;:librte_gro.a;:librte_gpudev.a;:librte_dispatcher.a;:librte_eventdev.a;:librte_efd.a;:librte_dmadev.a;:librte_distributor.a;:librte_cryptodev.a;:librte_compressdev.a;:librte_cfgfile.a;:librte_bpf.a;:librte_bitratestats.a;:librte_bbdev.a;:librte_acl.a;:librte_timer.a;:librte_hash.a;:librte_metrics.a;:librte_cmdline.a;:librte_pci.a;:librte_ethdev.a;:librte_meter.a;:librte_net.a;:librte_mbuf.a;:librte_mempool.a;:librte_rcu.a;:librte_ring.a;:librte_eal.a;:librte_telemetry.a;:librte_kvargs.a;:librte_log.a;IPSec_MB;rt;atomic;rte_node;rte_graph;rte_pipeline;rte_table;rte_pdump;rte_port;rte_fib;rte_pdcp;rte_ipsec;rte_vhost;rte_stack;rte_security;rte_sched;rte_reorder;rte_rib;rte_mldev;rte_regexdev;rte_rawdev;rte_power;rte_pcapng;rte_member;rte_lpm;rte_latencystats;rte_jobstats;rte_ip_frag;rte_gso;rte_gro;rte_gpudev;rte_dispatcher;rte_eventdev;rte_efd;rte_dmadev;rte_distributor;rte_cryptodev;rte_compressdev;rte_cfgfile;rte_bpf;rte_bitratestats;rte_bbdev;rte_acl;rte_timer;rte_hash;rte_metrics;rte_cmdline;rte_pci;rte_ethdev;rte_meter;rte_net;rte_mbuf;rte_mempool;rte_rcu;rte_ring;rte_eal;rte_telemetry;rte_kvargs;rte_log;m;dl;numa;fdt;bsd;md;mlx5;ibverbs;bnxt_re-rdmav34;cxgb4-rdmav34;efa;erdma-rdmav34;hns-rdmav34;irdma-rdmav34;mana;mlx4;mlx5;mthca-rdmav34;ocrdma-rdmav34;qedr-rdmav34;vmw_pvrdma-rdmav34;hfi1verbs-rdmav34;ipathverbs-rdmav34;rxe-rdmav34;siw-rdmav34;pthread;nl-3;pthread;ibverbs;bnxt_re-rdmav34;cxgb4-rdmav34;efa;erdma-rdmav34;hns-rdmav34;irdma-rdmav34;mlx4;mlx5;mthca-rdmav34;ocrdma-rdmav34;qedr-rdmav34;vmw_pvrdma-rdmav34;hfi1verbs-rdmav34;ipathverbs-rdmav34;rxe-rdmav34;siw-rdmav34;ibverbs;pthread;nl-3;pthread;xdp;elf;z;bpf;z;z;jansson;mana;ibverbs;bnxt_re-rdmav34;cxgb4-rdmav34;efa;erdma-rdmav34;hns-rdmav34;irdma-rdmav34;mana;mlx5;mthca-rdmav34;ocrdma-rdmav34;qedr-rdmav34;vmw_pvrdma-rdmav34;hfi1verbs-rdmav34;ipathverbs-rdmav34;rxe-rdmav34;siw-rdmav34;ibverbs;pthread;nl-3;pthread;mlx4;ibverbs;bnxt_re-rdmav34;cxgb4-rdmav34;efa;erdma-rdmav34;hns-rdmav34;irdma-rdmav34;mana;mlx4;mlx5;mthca-rdmav34;ocrdma-rdmav34;qedr-rdmav34;vmw_pvrdma-rdmav34;hfi1verbs-rdmav34;ipathverbs-rdmav34;rxe-rdmav34;siw-rdmav34;pthread;nl-3;pthread;pcap;dbus-1;systemd;ibverbs;bnxt_re-rdmav34;cxgb4-rdmav34;efa;erdma-rdmav34;hns-rdmav34;irdma-rdmav34;mana;mlx4;mlx5;mthca-rdmav34;ocrdma-rdmav34;qedr-rdmav34;vmw_pvrdma-rdmav34;hfi1verbs-rdmav34;ipathverbs-rdmav34;rxe-rdmav34;siw-rdmav34;ibverbs;pthread;nl-route-3;nl-3;pthread;crypto;dl;isal;elf;z;zstd"
+		},
+		{
+			"name" : "DPDK_STATIC_LIBRARY_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "DPDK_STATIC_LIBS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_STATIC_LIBS_L",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_STATIC_LIBS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_STATIC_LIBS_PATHS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "23.11.4"
+		},
+		{
+			"name" : "DPDK_libdpdk_INCLUDEDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_libdpdk_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_libdpdk_PREFIX",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "DPDK_libdpdk_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Details about finding PkgConfig"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "[/usr/bin/pkg-config][v1.8.1()]"
+		},
+		{
+			"name" : "HYPERSCAN_CFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-I/usr/include/hs"
+		},
+		{
+			"name" : "HYPERSCAN_CFLAGS_I",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_CFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_FOUND",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "HYPERSCAN_INCLUDEDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include"
+		},
+		{
+			"name" : "HYPERSCAN_INCLUDE_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include/hs"
+		},
+		{
+			"name" : "HYPERSCAN_LDFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-L/usr/lib/x86_64-linux-gnu;-lhs"
+		},
+		{
+			"name" : "HYPERSCAN_LDFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "HYPERSCAN_LIBRARIES",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "hs"
+		},
+		{
+			"name" : "HYPERSCAN_LIBRARY_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "HYPERSCAN_LIBS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_LIBS_L",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_LIBS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_LIBS_PATHS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_MODULE_NAME",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "libhs"
+		},
+		{
+			"name" : "HYPERSCAN_PREFIX",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_CFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-I/usr/include/hs"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_CFLAGS_I",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_CFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_INCLUDE_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/include/hs"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LDFLAGS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "-L/usr/lib/x86_64-linux-gnu;-lhs;-lstdc++;-lm;-lgcc_s;-lgcc;-lc;-lgcc_s;-lgcc"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LDFLAGS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBRARIES",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "hs;stdc++;m;gcc_s;gcc;c;gcc_s;gcc"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBRARY_DIRS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBS_L",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBS_OTHER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_STATIC_LIBS_PATHS",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "5.4.2"
+		},
+		{
+			"name" : "HYPERSCAN_libhs_INCLUDEDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_libhs_LIBDIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_libhs_PREFIX",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "HYPERSCAN_libhs_VERSION",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : ""
+		},
+		{
+			"name" : "PKG_CONFIG_ARGN",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Arguments to supply to pkg-config"
+				}
+			],
+			"type" : "STRING",
+			"value" : ""
+		},
+		{
+			"name" : "PKG_CONFIG_EXECUTABLE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "pkg-config executable"
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/bin/pkg-config"
+		},
+		{
+			"name" : "_CMAKE_LINKER_PUSHPOP_STATE_SUPPORTED",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "linker supports push/pop state"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "TRUE"
+		},
+		{
+			"name" : "__pkg_config_arguments_DPDK",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "REQUIRED;libdpdk"
+		},
+		{
+			"name" : "__pkg_config_arguments_HYPERSCAN",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "REQUIRED;libhs"
+		},
+		{
+			"name" : "__pkg_config_checked_DPDK",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "__pkg_config_checked_HYPERSCAN",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "1"
+		},
+		{
+			"name" : "hyperdpi_BINARY_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/mnt/d/desktop/vdt/build"
+		},
+		{
+			"name" : "hyperdpi_IS_TOP_LEVEL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "ON"
+		},
+		{
+			"name" : "hyperdpi_SOURCE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/mnt/d/desktop/vdt"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_bsd",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/libbsd.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_acl",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_acl.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_bbdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_bbdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_bitratestats",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_bitratestats.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_bpf",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_bpf.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_cfgfile",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_cfgfile.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_cmdline",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_cmdline.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_compressdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_compressdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_cryptodev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_cryptodev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_dispatcher",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_dispatcher.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_distributor",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_distributor.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_dmadev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_dmadev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_eal",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_eal.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_efd",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_efd.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_ethdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_ethdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_eventdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_eventdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_fib",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_fib.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_gpudev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_gpudev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_graph",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_graph.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_gro",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_gro.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_gso",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_gso.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_hash",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_hash.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_ip_frag",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_ip_frag.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_ipsec",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_ipsec.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_jobstats",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_jobstats.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_kvargs",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_kvargs.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_latencystats",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_latencystats.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_log",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_log.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_lpm",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_lpm.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_mbuf",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_mbuf.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_member",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_member.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_mempool",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_mempool.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_meter",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_meter.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_metrics",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_metrics.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_mldev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_mldev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_net",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_net.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_node",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_node.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_pcapng",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_pcapng.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_pci",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_pci.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_pdcp",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_pdcp.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_pdump",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_pdump.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_pipeline",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_pipeline.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_port",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_port.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_power",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_power.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_rawdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_rawdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_rcu",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_rcu.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_regexdev",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_regexdev.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_reorder",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_reorder.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_rib",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_rib.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_ring",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_ring.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_sched",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_sched.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_security",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_security.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_stack",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_stack.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_table",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_table.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_telemetry",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_telemetry.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_timer",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_timer.so"
+		},
+		{
+			"name" : "pkgcfg_lib_DPDK_rte_vhost",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/librte_vhost.so"
+		},
+		{
+			"name" : "pkgcfg_lib_HYPERSCAN_hs",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Path to a library."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/libhs.so"
+		},
+		{
+			"name" : "prefix_result",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : ""
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "/usr/lib/x86_64-linux-gnu"
+		}
+	],
+	"kind" : "cache",
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

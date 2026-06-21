@@ -1,0 +1,4 @@
+HTTP,http://malware.com.*,DROP
+HTTP,http://trusted-partner.com.*,FORWARD
+HTTPS,bad-gambling\.net.*,DROP
+HTTPS,.*facebook\.com.*,FORWARD

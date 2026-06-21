@@ -1,0 +1,3 @@
+/mnt/d/desktop/vdt/build/CMakeFiles/hyperdpi.dir
+/mnt/d/desktop/vdt/build/CMakeFiles/edit_cache.dir
+/mnt/d/desktop/vdt/build/CMakeFiles/rebuild_cache.dir

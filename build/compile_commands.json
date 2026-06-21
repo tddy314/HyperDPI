@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/main.c.o -c /mnt/d/desktop/vdt/src/main.c",
+  "file": "/mnt/d/desktop/vdt/src/main.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/main.c.o"
+},
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/dpi_engine.c.o -c /mnt/d/desktop/vdt/src/dpi_engine.c",
+  "file": "/mnt/d/desktop/vdt/src/dpi_engine.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/dpi_engine.c.o"
+},
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/parser.c.o -c /mnt/d/desktop/vdt/src/parser.c",
+  "file": "/mnt/d/desktop/vdt/src/parser.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/parser.c.o"
+},
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/stats.c.o -c /mnt/d/desktop/vdt/src/stats.c",
+  "file": "/mnt/d/desktop/vdt/src/stats.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/stats.c.o"
+}
+]
