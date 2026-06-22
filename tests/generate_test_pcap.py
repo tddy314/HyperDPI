@@ -57,7 +57,7 @@ def main():
             "10.0.0.2",
             40003,
             80,
-            b"GET /ok HTTP/1.1\r\nHost: trusted-partner.com\r\n\r\n",
+            b"GET /ok HTTP/1.1\r\nHost: safe-example.com\r\n\r\n",
         ),
     ]
 

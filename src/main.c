@@ -1,11 +1,12 @@
-#define NUM_BUFS 8191
+#define NUM_BUFS 131071
 #define MBUF_CACHE_SZ 256
 #define RX_RING_SZ 1024
-#define TX_RING_SZ 1024
+#define TX_RING_SZ 65536
 #define MAX_WORKERS 4
-#define WORKER_RING_SZ 1024
+#define WORKER_RING_SZ 8192
 #define TX_QUEUE_SZ 1024
 #define SCAN_TARGET_SZ 2048
+#define RX_RATE_LIMIT_BPS 1000000000ULL
 
 #include<stdio.h>
 #include<string.h>
@@ -15,11 +16,14 @@
 #include<rte_ethdev.h>
 #include<rte_mempool.h>
 #include<rte_mbuf.h>
+#include<rte_mbuf_dyn.h>
 #include<rte_ring.h>
 #include<rte_lcore.h>
 #include<rte_launch.h>
 #include<rte_cycles.h>
+#include<rte_pause.h>
 #include<stdbool.h>
+#include<stdatomic.h>
 #include<hs/hs.h>
 
 #include "pattern.h"
@@ -42,11 +46,28 @@ struct rte_ring *worker_rings[MAX_WORKERS];
 struct rte_ring *tx_ring;
 
 static struct rte_mempool *packet_pool;
+static int timestamp_dynfield_offset = -1;
+
+static const struct rte_mbuf_dynfield timestamp_dynfield_desc = {
+    .name = "hyperdpi_timestamp",
+    .size = sizeof(uint64_t),
+    .align = __alignof__(uint64_t),
+};
+
+static inline uint64_t *packet_timestamp(struct rte_mbuf *packet) {
+    return RTE_MBUF_DYNFIELD(
+        packet,
+        timestamp_dynfield_offset,
+        uint64_t *
+    );
+}
 
 char read_file_buff[MAX_PATTERN_LINE];
 int pattern_sz; 
 
 static int current_worker = 0;
+static unsigned int worker_count = MAX_WORKERS;
+static _Atomic unsigned int workers_ready = 0;
 
 
 static void trim_newline(char *s) {
@@ -67,6 +88,10 @@ void allocate_to_workers(struct rte_mbuf **packets, int packets_cnt) {
     );
 
     if(enqueued < (unsigned int)packets_cnt) {
+        stats_ring_drop_add(
+            rte_lcore_id(),
+            (unsigned int)packets_cnt - enqueued
+        );
         stats_drop_add(
             rte_lcore_id(),
             (unsigned int)packets_cnt - enqueued
@@ -77,11 +102,33 @@ void allocate_to_workers(struct rte_mbuf **packets, int packets_cnt) {
         }
     }
 
-    current_worker = (current_worker + 1) % MAX_WORKERS;
+    current_worker = (current_worker + 1) % worker_count;
+}
+
+bool parse_worker_count(int argc, char **argv) {
+    for(int i = 1; i < argc; i++) {
+        if(strcmp(argv[i], "--workers") != 0) continue;
+
+        if(i + 1 >= argc) return false;
+
+        char *end = NULL;
+        unsigned long value = strtoul(argv[i + 1], &end, 10);
+        if(*argv[i + 1] == '\0' || *end != '\0' ||
+           value < 2 || value > MAX_WORKERS) {
+            return false;
+        }
+
+        worker_count = (unsigned int)value;
+        return true;
+    }
+
+    return true;
 }
 
 int rx_thread(void *arg) {
     struct rte_mbuf *packets_rv[32];
+    uint64_t next_burst_tsc = rte_rdtsc();
+    uint64_t tsc_hz = rte_get_tsc_hz();
 
     while(1) {
         uint16_t packets_rv_cnt = rte_eth_rx_burst(0, 0, packets_rv, 32);
@@ -89,11 +136,25 @@ int rx_thread(void *arg) {
 
         uint64_t bytes_rv = 0;
         for(uint16_t i = 0; i < packets_rv_cnt; i++) {
+            *packet_timestamp(packets_rv[i]) = rte_rdtsc();
             bytes_rv += rte_pktmbuf_pkt_len(packets_rv[i]);
         }
 
         stats_rx_add(rte_lcore_id(), packets_rv_cnt, bytes_rv);
         allocate_to_workers(packets_rv, packets_rv_cnt);
+
+        uint64_t burst_cycles =
+            bytes_rv * 8ULL * tsc_hz / RX_RATE_LIMIT_BPS;
+        uint64_t now = rte_rdtsc();
+
+        if(next_burst_tsc < now) {
+            next_burst_tsc = now;
+        }
+
+        next_burst_tsc += burst_cycles;
+        while(rte_rdtsc() < next_burst_tsc) {
+            rte_pause();
+        }
     }
 
     return 0;
@@ -102,7 +163,14 @@ int rx_thread(void *arg) {
 int worker_thread(void *arg) {
     WorkerArg *w = (WorkerArg *)arg;
     struct rte_mbuf *packets[32];
+    struct rte_mbuf *forward_packets[32];
     unsigned int core_id = rte_lcore_id();
+
+    atomic_fetch_add_explicit(
+        &workers_ready,
+        1,
+        memory_order_release
+    );
     
     while(1) {
         unsigned int packets_cnt = rte_ring_dequeue_burst(
@@ -114,9 +182,12 @@ int worker_thread(void *arg) {
 
         if(packets_cnt == 0) continue;
 
+        unsigned int forward_cnt = 0;
+
         for(int i = 0; i < packets_cnt; i++) {
             ParsedPacket parsed;
             char scan_target[SCAN_TARGET_SZ];
+            uint32_t packet_len = rte_pktmbuf_pkt_len(packets[i]);
 
             bool parsed_ok = parser_packet(
                 packets[i],
@@ -126,6 +197,11 @@ int worker_thread(void *arg) {
             );
 
             if(!parsed_ok) {
+                stats_latency_add(
+                    core_id,
+                    rte_rdtsc() - *packet_timestamp(packets[i])
+                );
+                stats_processed_add(core_id, 1, packet_len);
                 stats_non_dpi_add(core_id, 1);
                 stats_drop_add(core_id, 1);
                 rte_pktmbuf_free(packets[i]);
@@ -150,6 +226,13 @@ int worker_thread(void *arg) {
                 &scan_result
             );
 
+            stats_processed_add(core_id, 1, packet_len);
+            stats_latency_add(
+                core_id,
+                rte_rdtsc() - *packet_timestamp(packets[i])
+            );
+
+            /*
             if(scan_ok && scan_result.matched) {
                 printf(
                     "MATCH target=%s rule_id=%u action=%s\n",
@@ -160,6 +243,7 @@ int worker_thread(void *arg) {
             } else if(scan_ok) {
                 printf("NO MATCH target=%s action=FORWARD\n", scan_target);
             }
+            */
 
             if(!scan_ok || scan_result.action == DROP) {
                 stats_drop_add(core_id, 1);
@@ -168,10 +252,25 @@ int worker_thread(void *arg) {
             }
 
     
-            if (rte_ring_enqueue(w->tx_queue, packets[i]) < 0) {
-                stats_drop_add(core_id, 1);
-                // TX ring đầy, phải giải phóng packet. 
-                rte_pktmbuf_free(packets[i]);
+            forward_packets[forward_cnt++] = packets[i];
+        }
+
+        if(forward_cnt > 0) {
+            unsigned int enqueued = rte_ring_enqueue_burst(
+                w->tx_queue,
+                (void **)forward_packets,
+                forward_cnt,
+                NULL
+            );
+
+            if(enqueued < forward_cnt) {
+                unsigned int dropped = forward_cnt - enqueued;
+                stats_ring_drop_add(core_id, dropped);
+                stats_drop_add(core_id, dropped);
+
+                for(unsigned int i = enqueued; i < forward_cnt; i++) {
+                    rte_pktmbuf_free(forward_packets[i]);
+                }
             }
         }
     }
@@ -360,7 +459,7 @@ void read_pattern() {
 }
 
 bool check_lcore_count() {
-    unsigned int cores_need = 1 + MAX_WORKERS + 1 + 1;
+    unsigned int cores_need = 1 + worker_count + 1 + 1;
     unsigned int avaiable_cores = rte_lcore_count() - 1;
 
     return (avaiable_cores >= cores_need);
@@ -388,7 +487,7 @@ int init_dpdk_port(uint16_t port_id){ // khởi tạo port để đọc traffic
     cnt = rte_eth_tx_queue_setup(
         port_id,
         0,
-        TX_RING_SZ,
+        TX_QUEUE_SZ,
         rte_eth_dev_socket_id(port_id),
         NULL
     );
@@ -403,9 +502,9 @@ int init_dpdk_port(uint16_t port_id){ // khởi tạo port để đọc traffic
 }
 
 bool init_worker_rings() {
-    for(int i = 0; i < MAX_WORKERS; i++) {
+    for(unsigned int i = 0; i < worker_count; i++) {
         char ring_name[30];
-        snprintf(ring_name, sizeof(ring_name), "worker %d", i);
+        snprintf(ring_name, sizeof(ring_name), "worker %u", i);
         worker_rings[i] = rte_ring_create(
             ring_name,
             WORKER_RING_SZ,
@@ -448,6 +547,14 @@ bool init_dpdk(int argc, char **argv) {
         return false;
     }
 
+    timestamp_dynfield_offset = rte_mbuf_dynfield_register(
+        &timestamp_dynfield_desc
+    );
+    if(timestamp_dynfield_offset < 0) {
+        printf("Cannot register mbuf timestamp dynamic field\n");
+        return false;
+    }
+
     packet_pool = rte_pktmbuf_pool_create(
         "PACKET_POOL",
         NUM_BUFS,
@@ -473,43 +580,59 @@ bool init_dpdk(int argc, char **argv) {
 }
 
 bool init_threads() {
-    
     if(!check_lcore_count()) return false;
-    
-    unsigned int lcore_id;
-    int res;
-    // init rx thread
-    lcore_id = rte_get_next_lcore(rte_lcore_id(), 1, 0);
-    res = rte_eal_remote_launch(rx_thread, NULL, lcore_id);
-    if(res < 0) return false;
 
-    // init workers thread
-    for(int i = 0; i < MAX_WORKERS; i++) {
+    unsigned int lcore_id = rte_lcore_id();
+    int res;
+
+    // Launch Workers .
+    for(unsigned int i = 0; i < worker_count; i++) {
         worker_args[i].worker_id = i;
         worker_args[i].packet_queue = worker_rings[i];
         worker_args[i].tx_queue = tx_ring;
-        if(!dpi_engine_clone_scratch(&worker_args[i].scratch)) return false;
+
+        if(!dpi_engine_clone_scratch(&worker_args[i].scratch)) {
+            return false;
+        }
 
         lcore_id = rte_get_next_lcore(lcore_id, 1, 0);
-        res = rte_eal_remote_launch(worker_thread, &worker_args[i], lcore_id);
+        res = rte_eal_remote_launch(
+            worker_thread,
+            &worker_args[i],
+            lcore_id
+        );
         if(res < 0) return false;
     }
 
-    // init tx_thread
+    // Launch TX.
     lcore_id = rte_get_next_lcore(lcore_id, 1, 0);
     res = rte_eal_remote_launch(tx_thread, NULL, lcore_id);
     if(res < 0) return false;
 
-    // init stats_thead
+    // Launch Stats.
     lcore_id = rte_get_next_lcore(lcore_id, 1, 0);
     res = rte_eal_remote_launch(stats_thread, NULL, lcore_id);
+    if(res < 0) return false;
 
-    return (res == 0);
+    while(atomic_load_explicit(
+        &workers_ready,
+        memory_order_acquire
+    ) < worker_count) {
+        rte_pause();
+    }
+
+    // Launch RX .
+    lcore_id = rte_get_next_lcore(lcore_id, 1, 0);
+    res = rte_eal_remote_launch(rx_thread, NULL, lcore_id);
+
+    return res == 0;
 }
 
 int main(int argc, char **argv) {
-    
-    if(!init_dpdk(argc, argv)|| !init_database() || !init_threads()) return 1;
+    if(!parse_worker_count(argc, argv) ||
+       !init_dpdk(argc, argv) ||
+       !init_database() ||
+       !init_threads()) return 1;
     
     rte_eal_mp_wait_lcore();
     return 0;

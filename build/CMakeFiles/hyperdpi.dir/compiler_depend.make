@@ -378,6 +378,7 @@ CMakeFiles/hyperdpi.dir/src/main.c.o: /mnt/d/desktop/vdt/src/main.c \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdatomic.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
@@ -894,8 +895,6 @@ CMakeFiles/hyperdpi.dir/src/stats.c.o: /mnt/d/desktop/vdt/src/stats.c \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/xtestintrin.h
 
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/stdatomic.h:
-
 /mnt/d/desktop/vdt/src/stats.c:
 
 /usr/include/ctype.h:
@@ -925,6 +924,8 @@ CMakeFiles/hyperdpi.dir/src/stats.c.o: /mnt/d/desktop/vdt/src/stats.c \
 /usr/lib/gcc/x86_64-linux-gnu/13/include/tmmintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdatomic.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h:
 
