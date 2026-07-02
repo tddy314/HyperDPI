@@ -17,6 +17,8 @@ __pycache__/
 # Generated packet captures
 data/pcaps/output*.pcap
 data/pcaps/traffic_benchmark.pcap
+data/pcaps/traffic_advanced_benchmark.pcap
+data/pcaps/traffic_advanced_benchmark_smoke.pcap
 
 # Benchmark output
 *.log

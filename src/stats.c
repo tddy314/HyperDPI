@@ -456,3 +456,7 @@ int stats_thread(void *arg) {
     }
     return 0;
 }
+
+int advanced_stats_thread(void *arg) {
+    return stats_thread(arg);
+}

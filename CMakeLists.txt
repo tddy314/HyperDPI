@@ -15,6 +15,8 @@ add_executable(hyperdpi
     src/dpi_engine.c
     src/parser.c
     src/stats.c
+    src/advance/ip_reassembly.c
+    src/advance/tcp_reassembly.c
 )
 
 target_include_directories(hyperdpi PRIVATE

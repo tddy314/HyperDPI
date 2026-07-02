@@ -27,4 +27,6 @@ void stats_drop_add(unsigned int core_id, uint64_t packet_count);
 void stats_ring_drop_add(unsigned int core_id, uint64_t packet_count);
 
 int stats_thread(void *arg);
+
+int advanced_stats_thread(void *arg);
 #endif

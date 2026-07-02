@@ -276,4 +276,6 @@ CMakeFiles/hyperdpi.dir/src/main.c.o: /mnt/d/desktop/vdt/src/main.c \
  /mnt/d/desktop/vdt/include/pattern.h /mnt/d/desktop/vdt/include/main.h \
  /mnt/d/desktop/vdt/include/dpi_engine.h \
  /mnt/d/desktop/vdt/include/pattern.h /mnt/d/desktop/vdt/include/main.h \
- /mnt/d/desktop/vdt/include/parser.h /mnt/d/desktop/vdt/include/stats.h
+ /mnt/d/desktop/vdt/include/parser.h /mnt/d/desktop/vdt/include/stats.h \
+ /mnt/d/desktop/vdt/include/advance/ip_reassembly.h \
+ /mnt/d/desktop/vdt/include/advance/tcp_reassembly.h
