@@ -96,6 +96,40 @@ int pattern_sz;
 static int current_worker = 0;
 static unsigned int worker_count = MAX_WORKERS;
 static _Atomic unsigned int workers_ready = 0;
+static bool match_log_enabled = false;
+
+static bool parse_print_mode(int argc, char **argv) {
+    for(int i = 1; i < argc; i++) {
+        if(strcmp(argv[i], "--show-match") == 0 ||
+           strcmp(argv[i], "--log-match") == 0) {
+            match_log_enabled = true;
+            stats_set_print_enabled(true);
+            continue;
+        }
+
+        if(strcmp(argv[i], "--print-mode") != 0) continue;
+
+        if(i + 1 >= argc) return false;
+
+        if(strcmp(argv[i + 1], "performance") == 0) {
+            match_log_enabled = false;
+            stats_set_print_enabled(true);
+        } else if(strcmp(argv[i + 1], "match") == 0) {
+            match_log_enabled = true;
+            stats_set_print_enabled(false);
+        } else if(strcmp(argv[i + 1], "both") == 0) {
+            match_log_enabled = true;
+            stats_set_print_enabled(true);
+        } else if(strcmp(argv[i + 1], "none") == 0) {
+            match_log_enabled = false;
+            stats_set_print_enabled(false);
+        } else {
+            return false;
+        }
+    }
+
+    return true;
+}
 
 static bool is_advanced_mode(int argc, char **argv) {
     for(int i = 1; i < argc; i++) {
@@ -286,18 +320,19 @@ int worker_thread(void *arg) {
                 rte_rdtsc() - *packet_timestamp(packets[i])
             );
 
-            
-            // if(scan_ok && scan_result.matched) {
-            //     printf(
-            //         "MATCH target=%s rule_id=%u action=%s\n",
-            //         scan_target,
-            //         scan_result.rule_id,
-            //         scan_result.action == DROP ? "DROP" : "FORWARD"
-            //     );
-            // } else if(scan_ok) {
-            //     printf("NO MATCH target=%s action=FORWARD\n", scan_target);
-            // }
-            
+            if(match_log_enabled) {
+                if(scan_ok && scan_result.matched) {
+                    printf(
+                        "MATCH target=%s rule_id=%u action=%s\n",
+                        scan_target,
+                        scan_result.rule_id,
+                        scan_result.action == DROP ? "DROP" : "FORWARD"
+                    );
+                } else if(scan_ok) {
+                    printf("NO MATCH target=%s action=FORWARD\n", scan_target);
+                }
+            }
+
 
             if(!scan_ok || scan_result.action == DROP) {
                 stats_drop_add(core_id, 1);
@@ -1129,16 +1164,21 @@ int advanced_worker_thread(void *arg){
                 &scan_result
             );
 
-            // if(scan_ok && scan_result.matched) {
-            //     printf(
-            //         "ADV MATCH target=%s rule_id=%u action=%s\n",
-            //         scan_target,
-            //         scan_result.rule_id,
-            //         scan_result.action == DROP ? "DROP" : "FORWARD"
-            //     );
-            // } else if(scan_ok) {
-            //     printf("ADV NO MATCH target=%s action=FORWARD\n", scan_target);
-            // }
+            if(match_log_enabled) {
+                if(scan_ok && scan_result.matched) {
+                    printf(
+                        "ADV MATCH target=%s rule_id=%u action=%s\n",
+                        scan_target,
+                        scan_result.rule_id,
+                        scan_result.action == DROP ? "DROP" : "FORWARD"
+                    );
+                } else if(scan_ok) {
+                    printf(
+                        "ADV NO MATCH target=%s action=FORWARD\n",
+                        scan_target
+                    );
+                }
+            }
 
             if(tcp_result != TCP_REASM_READY) {
                 stats_processed_add(core_id, 1, packet_len);
@@ -1270,6 +1310,7 @@ int advanced_entry(int argc, char **argv) {
 int main(int argc, char **argv) {
 
     if(!parse_worker_count(argc, argv) ||
+    !parse_print_mode(argc, argv) ||
     !init_dpdk(argc, argv) ||
     !init_database()) return 1;
 

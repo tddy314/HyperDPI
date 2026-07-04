@@ -3,6 +3,7 @@
 #ifndef STATS_H
 #define STATS_H
 #include <stdint.h>
+#include <stdbool.h>
 
 
 void stats_rx_add(
@@ -25,6 +26,8 @@ void stats_latency_add(unsigned int core_id, uint64_t latency_cycles);
 void stats_forward_add(unsigned int core_id, uint64_t packet_count);
 void stats_drop_add(unsigned int core_id, uint64_t packet_count);
 void stats_ring_drop_add(unsigned int core_id, uint64_t packet_count);
+
+void stats_set_print_enabled(bool enabled);
 
 int stats_thread(void *arg);
 

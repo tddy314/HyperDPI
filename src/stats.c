@@ -2,6 +2,7 @@
 #include <inttypes.h>
 #include <stdio.h>
 #include <stdatomic.h>
+#include <stdbool.h>
 
 #include <rte_common.h>
 #include <rte_lcore.h>
@@ -34,6 +35,15 @@ typedef struct {
 
 static CoreStats core_stats[RTE_MAX_LCORE];
 static _Atomic uint64_t latency_report_epoch;
+static _Atomic bool print_enabled = true;
+
+void stats_set_print_enabled(bool enabled) {
+    atomic_store_explicit(
+        &print_enabled,
+        enabled,
+        memory_order_relaxed
+    );
+}
 
 static void atomic_update_max(
     _Atomic uint64_t *counter,
@@ -389,54 +399,56 @@ int stats_thread(void *arg) {
 
         report_number++;
 
-        printf("\n[Stats #%" PRIu64 "]\n", report_number);
+        if(atomic_load_explicit(&print_enabled, memory_order_relaxed)) {
+            printf("\n[Stats #%" PRIu64 "]\n", report_number);
 
-        printf(
-            "RX: %.2f Mbps | %.0f PPS | "
-            "Processed: %.2f Mbps | %.0f PPS\n",
-            throughput_mbps,
-            pps,
-            processing_mbps,
-            processing_pps
-        );
+            printf(
+                "RX: %.2f Mbps | %.0f PPS | "
+                "Processed: %.2f Mbps | %.0f PPS\n",
+                throughput_mbps,
+                pps,
+                processing_mbps,
+                processing_pps
+            );
 
-        printf(
-            "Total: %" PRIu64 " | Processed-Total: %" PRIu64
-            " | HTTP: %" PRIu64 " | HTTPS: %" PRIu64
-            " | Non-DPI: %" PRIu64 "\n",
-            total_packets,
-            total_processed_packets,
-            total_http,
-            total_https,
-            total_non_dpi
-        );
+            printf(
+                "Total: %" PRIu64 " | Processed-Total: %" PRIu64
+                " | HTTP: %" PRIu64 " | HTTPS: %" PRIu64
+                " | Non-DPI: %" PRIu64 "\n",
+                total_packets,
+                total_processed_packets,
+                total_http,
+                total_https,
+                total_non_dpi
+            );
 
-        printf(
-            "Forwarded: %" PRIu64 " | Dropped: %" PRIu64
-            " | Ring-Drop: %" PRIu64 "\n",
-            total_forwarded,
-            total_dropped,
-            total_ring_dropped
-        );
+            printf(
+                "Forwarded: %" PRIu64 " | Dropped: %" PRIu64
+                " | Ring-Drop: %" PRIu64 "\n",
+                total_forwarded,
+                total_dropped,
+                total_ring_dropped
+            );
 
-        printf(
-            "Latency Avg: %.2f us | Interval-Max: %.2f us | "
-            "Overall-Max: %.2f us | Samples: %" PRIu64 "\n",
-            average_latency_us,
-            interval_max_latency_us,
-            max_latency_us,
-            interval_latency_samples
-        );
+            printf(
+                "Latency Avg: %.2f us | Interval-Max: %.2f us | "
+                "Overall-Max: %.2f us | Samples: %" PRIu64 "\n",
+                average_latency_us,
+                interval_max_latency_us,
+                max_latency_us,
+                interval_latency_samples
+            );
 
-        printf(
-            "Latency Packets: %" PRIu64 " | <= 1 ms: %" PRIu64
-            " (%.2f%%) | > 1 ms: %" PRIu64 " (%.2f%%)\n",
-            interval_latency_samples,
-            interval_latency_within_1ms,
-            latency_within_1ms_percent,
-            interval_latency_over_1ms,
-            latency_over_1ms_percent
-        );
+            printf(
+                "Latency Packets: %" PRIu64 " | <= 1 ms: %" PRIu64
+                " (%.2f%%) | > 1 ms: %" PRIu64 " (%.2f%%)\n",
+                interval_latency_samples,
+                interval_latency_within_1ms,
+                latency_within_1ms_percent,
+                interval_latency_over_1ms,
+                latency_over_1ms_percent
+            );
+        }
 
         atomic_fetch_add_explicit(
             &latency_report_epoch,
