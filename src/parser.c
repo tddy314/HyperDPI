@@ -554,9 +554,7 @@ bool parser_packet(struct rte_mbuf *packet, ParsedPacket *out, char* scan_target
     out->dst_port = 0;
 
     if (rte_pktmbuf_data_len(packet) < rte_pktmbuf_pkt_len(packet)) {
-        if (rte_pktmbuf_linearize(packet) < 0) {
-            return false;
-        }
+        return false;
     }
 
     uint32_t packet_len = rte_pktmbuf_pkt_len(packet);

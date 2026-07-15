@@ -3,6 +3,10 @@ project_details
 tmp_docx_extract
 benchmark_30m.log
 memory_30m.log
+benchmark_30m_advance.log
+benchmark_cpu.log
+
+memory_30m_advance.log
 
 # Build artifacts
 build/
