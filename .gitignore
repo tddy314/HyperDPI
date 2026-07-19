@@ -1,3 +1,28 @@
 project_details
 .agents
 tmp_docx_extract
+benchmark_30m.log
+memory_30m.log
+benchmark_30m_advance.log
+benchmark_cpu.log
+
+memory_30m_advance.log
+
+# Build artifacts
+build/
+
+# Local editor configuration
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated packet captures
+data/pcaps/output*.pcap
+data/pcaps/traffic_benchmark.pcap
+data/pcaps/traffic_advanced_benchmark.pcap
+data/pcaps/traffic_advanced_benchmark_smoke.pcap
+
+# Benchmark output
+*.log

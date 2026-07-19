@@ -22,5 +22,17 @@
   "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/stats.c.o -c /mnt/d/desktop/vdt/src/stats.c",
   "file": "/mnt/d/desktop/vdt/src/stats.c",
   "output": "CMakeFiles/hyperdpi.dir/src/stats.c.o"
+},
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/advance/ip_reassembly.c.o -c /mnt/d/desktop/vdt/src/advance/ip_reassembly.c",
+  "file": "/mnt/d/desktop/vdt/src/advance/ip_reassembly.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/advance/ip_reassembly.c.o"
+},
+{
+  "directory": "/mnt/d/desktop/vdt/build",
+  "command": "/usr/bin/gcc  -I/mnt/d/desktop/vdt/include -I/usr/include/hs -I/usr/include/dpdk -I/usr/include/dpdk/../x86_64-linux-gnu/dpdk -I/usr/include/libnl3 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -g -std=gnu11 -include rte_config.h -march=corei7 -mrtm -o CMakeFiles/hyperdpi.dir/src/advance/tcp_reassembly.c.o -c /mnt/d/desktop/vdt/src/advance/tcp_reassembly.c",
+  "file": "/mnt/d/desktop/vdt/src/advance/tcp_reassembly.c",
+  "output": "CMakeFiles/hyperdpi.dir/src/advance/tcp_reassembly.c.o"
 }
 ]

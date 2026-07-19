@@ -81,12 +81,12 @@ clean: CMakeFiles/hyperdpi.dir/clean
 CMakeFiles/hyperdpi.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/d/desktop/vdt/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target hyperdpi"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/d/desktop/vdt/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target hyperdpi"
 .PHONY : CMakeFiles/hyperdpi.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/hyperdpi.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/d/desktop/vdt/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/d/desktop/vdt/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/hyperdpi.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/d/desktop/vdt/build/CMakeFiles 0
 .PHONY : CMakeFiles/hyperdpi.dir/rule

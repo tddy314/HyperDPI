@@ -539,7 +539,10 @@ bool parse_tls_sni(
 
     return false;
 }
+
+// con trỏ data lấy từ rte_mbuf trỏ tới đầu vùng này:
 /// Ethernet header | IPv4 header | TCP header | HTTP/TLS payload
+// giả sử gói tin nằm trong trong 1 mbuf và không bị fragmentation
 bool parser_packet(struct rte_mbuf *packet, ParsedPacket *out, char* scan_target, size_t scan_target_size) {
     if (packet == NULL || out == NULL) {
         return false;
@@ -549,6 +552,10 @@ bool parser_packet(struct rte_mbuf *packet, ParsedPacket *out, char* scan_target
     out->payload = NULL;
     out->payload_len = 0;
     out->dst_port = 0;
+
+    if (rte_pktmbuf_data_len(packet) < rte_pktmbuf_pkt_len(packet)) {
+        return false;
+    }
 
     uint32_t packet_len = rte_pktmbuf_pkt_len(packet);
     uint32_t data_len = rte_pktmbuf_data_len(packet);

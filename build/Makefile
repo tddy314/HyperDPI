@@ -129,6 +129,54 @@ hyperdpi/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/build
 .PHONY : hyperdpi/fast
 
+src/advance/ip_reassembly.o: src/advance/ip_reassembly.c.o
+.PHONY : src/advance/ip_reassembly.o
+
+# target to build an object file
+src/advance/ip_reassembly.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/ip_reassembly.c.o
+.PHONY : src/advance/ip_reassembly.c.o
+
+src/advance/ip_reassembly.i: src/advance/ip_reassembly.c.i
+.PHONY : src/advance/ip_reassembly.i
+
+# target to preprocess a source file
+src/advance/ip_reassembly.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/ip_reassembly.c.i
+.PHONY : src/advance/ip_reassembly.c.i
+
+src/advance/ip_reassembly.s: src/advance/ip_reassembly.c.s
+.PHONY : src/advance/ip_reassembly.s
+
+# target to generate assembly for a file
+src/advance/ip_reassembly.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/ip_reassembly.c.s
+.PHONY : src/advance/ip_reassembly.c.s
+
+src/advance/tcp_reassembly.o: src/advance/tcp_reassembly.c.o
+.PHONY : src/advance/tcp_reassembly.o
+
+# target to build an object file
+src/advance/tcp_reassembly.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/tcp_reassembly.c.o
+.PHONY : src/advance/tcp_reassembly.c.o
+
+src/advance/tcp_reassembly.i: src/advance/tcp_reassembly.c.i
+.PHONY : src/advance/tcp_reassembly.i
+
+# target to preprocess a source file
+src/advance/tcp_reassembly.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/tcp_reassembly.c.i
+.PHONY : src/advance/tcp_reassembly.c.i
+
+src/advance/tcp_reassembly.s: src/advance/tcp_reassembly.c.s
+.PHONY : src/advance/tcp_reassembly.s
+
+# target to generate assembly for a file
+src/advance/tcp_reassembly.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hyperdpi.dir/build.make CMakeFiles/hyperdpi.dir/src/advance/tcp_reassembly.c.s
+.PHONY : src/advance/tcp_reassembly.c.s
+
 src/dpi_engine.o: src/dpi_engine.c.o
 .PHONY : src/dpi_engine.o
 
@@ -234,6 +282,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... hyperdpi"
+	@echo "... src/advance/ip_reassembly.o"
+	@echo "... src/advance/ip_reassembly.i"
+	@echo "... src/advance/ip_reassembly.s"
+	@echo "... src/advance/tcp_reassembly.o"
+	@echo "... src/advance/tcp_reassembly.i"
+	@echo "... src/advance/tcp_reassembly.s"
 	@echo "... src/dpi_engine.o"
 	@echo "... src/dpi_engine.i"
 	@echo "... src/dpi_engine.s"
